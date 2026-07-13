@@ -1,0 +1,70 @@
+body{
+      background-image: linear-gradient (45deg,
+            #ff9966,
+            #66ffff);
+    background-size: 400% 400%;
+    animation: bg 10s infinite;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 600px;
+     margin: auto;
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(#0000ff59 30% , blue);
+    color: white;
+    height: 400px;
+    width: 400px;
+   
+     /* background-image: linear-gradient (45deg,
+            #ff9966,
+            #66ffff); */
+    background-size: 400% 400%;
+    animation: bg 5s infinite;
+    animation-delay: 0s;
+}
+
+@keyframes bg {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    0% {
+        background-position: 0% 50%;
+    }
+}
+input{
+    border: none;
+    border-bottom: 1px solid white;
+    padding: 10px;
+    margin: 10px;
+    background-color: transparent;
+   color: white;
+    outline: none;
+}
+input:focus{
+    transform: translateY(-3px);
+
+}
+.btn{
+    border: none;
+}
+.btn:hover{
+    cursor: pointer;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+h3{
+    font-weight: bold;
+}
